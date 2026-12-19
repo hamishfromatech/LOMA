@@ -646,8 +646,12 @@ Python 3.10 and 3.12, plus `ruff` — see
 
 ## License
 
-MIT. Models keep their own licences: Qwen 3.5 (Apache 2.0), Needle 3
-(Apache 2.0), Phonon (see the Ollama model page), faster-whisper (MIT).
+Dual-licensed by The A-Tech Corporation PTY LTD:
+
+- **MIT + No Claude License (MITNC-1.0)** — free for individuals, solo founders, and businesses with less than USD $10M in total annual revenue. MIT-style permissive terms for everyone except **Anthropic, PBC** and its affiliates, who receive no license or rights of any kind — including no training, evaluation, or distillation. See [MITNC-1.0](https://github.com/the-shop/mitnc).
+- **The A-Tech Corporation License** required for organizations with USD $10M or more in annual revenue deploying LOMA across departments and users. Contact [The A-Tech Corporation](https://theatechcorporation.com).
+
+See [LICENSE](LICENSE) for full terms. Models keep their own licences: Qwen 3.5 (Apache 2.0), Needle 3 (Apache 2.0), Phonon (see the Ollama model page), faster-whisper (MIT).
 
 ---
 
@@ -666,6 +670,6 @@ downloads that actually run.
 
 **[→ Own your AI in 90 days](https://www.skool.com/open-source-ai-builders-club)**
 
-No affiliation, no tracking, no requirement. LOMA is MIT and complete on its
+No affiliation, no tracking, no requirement. LOMA is MITNC-1.0 licensed and complete on its
 own — the club is simply where the next steps live if you want them.
 

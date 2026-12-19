@@ -8,12 +8,11 @@ version = "0.1.0"
 description = "LOMA - Local Offline Mini Assistant: faster-whisper STT + lfm3 text/vision models (swapped with Ollama keep_alive) + Needle 3 routing + Phonon TTS, under 3 GB of RAM."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "hamishfromatech" }]
 keywords = ["voice-agent", "offline", "ollama", "whisper", "tts", "stt", "mcp", "needle", "local-ai"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
